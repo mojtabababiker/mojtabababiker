@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">A software developer, mainly focus on front-end side, obsessed with clean and maintainable code, building nothing but exceptional.</p>
+<p align="left">A software engineer, obsessed with clean and maintainable code, building nothing but exceptional usable solutions.</p>
 
 ###
 
